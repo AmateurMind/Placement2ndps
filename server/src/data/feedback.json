@@ -1,0 +1,20 @@
+[
+  {
+    "studentId": "stu-001",
+    "internshipId": "int-001",
+    "feedbackText": "Strong fundamentals and quick learner.",
+    "completionStatus": "in-progress"
+  },
+  {
+    "studentId": "stu-003",
+    "internshipId": "int-004",
+    "feedbackText": "Excellent back-end design skills.",
+    "completionStatus": "completed"
+  },
+  {
+    "studentId": "stu-002",
+    "internshipId": "effd1d97-6b5d-4150-89ca-15d0769b8d1e",
+    "feedbackText": "good",
+    "completionStatus": "in-progress"
+  }
+]

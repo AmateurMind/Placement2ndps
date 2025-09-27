@@ -1,0 +1,47 @@
+[
+  {
+    "id": "stu-001",
+    "name": "Aarav Patel",
+    "email": "aarav.patel@example.edu",
+    "department": "CSE",
+    "semester": 6,
+    "skills": ["React", "Node.js", "MongoDB", "JavaScript"],
+    "resumeLink": "https://example.com/resume/aarav"
+  },
+  {
+    "id": "stu-002",
+    "name": "Ishita Sharma",
+    "email": "ishita.sharma@example.edu",
+    "department": "ECE",
+    "semester": 7,
+    "skills": ["Python", "Data Analysis", "SQL"],
+    "resumeLink": "https://example.com/resume/ishita"
+  },
+  {
+    "id": "stu-003",
+    "name": "Rohan Gupta",
+    "email": "rohan.gupta@example.edu",
+    "department": "CSE",
+    "semester": 8,
+    "skills": ["Java", "Spring", "PostgreSQL"],
+    "resumeLink": "https://example.com/resume/rohan"
+  },
+  {
+    "id": "stu-004",
+    "name": "Meera Nair",
+    "email": "meera.nair@example.edu",
+    "department": "ME",
+    "semester": 6,
+    "skills": ["CAD", "ANSYS"],
+    "resumeLink": "https://example.com/resume/meera"
+  },
+  {
+    "id": "stu-005",
+    "name": "Zaid Khan",
+    "email": "zaid.khan@example.edu",
+    "department": "CSE",
+    "semester": 5,
+    "skills": ["TypeScript", "React", "Express"],
+    "resumeLink": "https://example.com/resume/zaid"
+  }
+]
